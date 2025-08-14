@@ -27,7 +27,7 @@ public class DatabaseConnection {
     public static Connection getConnection() throws SQLException {
         if (dbURL == null) {
             // Fallback for direct usage without servlet context
-            dbURL = "jdbc:mysql://localhost:3306/infoviaan_db";
+            dbURL = "jdbc:mariadb://localhost:3306/infoviaan_db";
             dbUser = "infoviaan";
             dbPassword = "password123";
         }
